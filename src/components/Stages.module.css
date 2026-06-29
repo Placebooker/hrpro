@@ -1,0 +1,122 @@
+.stages {
+  padding: 100px 0;
+  background-color: var(--color-light);
+}
+
+.title {
+  text-transform: uppercase;
+  font-size: 2.5rem;
+  color: var(--color-primary);
+  margin-bottom: 60px;
+  display: inline-block;
+  background-color: var(--color-dark);
+  padding: 10px 30px;
+  border-radius: 5px;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.item {
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+}
+
+.item:nth-child(even) {
+  flex-direction: row-reverse;
+}
+
+.item:nth-child(even) .numberWrapper {
+  margin-left: 30px;
+  margin-right: 0;
+}
+
+.numberWrapper {
+  width: 120px;
+  height: 120px;
+  background-color: var(--color-primary);
+  clip-path: polygon(25% 5%, 75% 5%, 100% 50%, 75% 95%, 25% 95%, 0% 50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px;
+  flex-shrink: 0;
+  position: relative;
+  z-index: 2;
+}
+
+.numberInner {
+  width: 100%;
+  height: 100%;
+  background-color: var(--color-dark);
+  clip-path: polygon(25% 5%, 75% 5%, 100% 50%, 75% 95%, 25% 95%, 0% 50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3rem;
+  font-weight: 900;
+  color: var(--color-white);
+}
+
+.content {
+  flex: 1;
+  background-color: var(--color-white);
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+  position: relative;
+}
+
+.item:nth-child(even) .content {
+  text-align: right;
+}
+
+.itemTitle {
+  font-size: 1.5rem;
+  color: var(--color-dark);
+  text-transform: uppercase;
+  margin-bottom: 15px;
+  font-weight: 700;
+  display: inline-block;
+  background-color: var(--color-primary);
+  padding: 5px 15px;
+  border-radius: 5px;
+}
+
+.itemDescription {
+  font-size: 1.05rem;
+  line-height: 1.6;
+  margin-bottom: 15px;
+  color: #444;
+}
+
+.itemResult {
+  background-color: var(--color-dark);
+  color: var(--color-white);
+  padding: 15px;
+  border-radius: 5px;
+  font-weight: 500;
+}
+
+.itemResult span {
+  color: var(--color-primary);
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+@media (max-width: 768px) {
+  .item, .item:nth-child(even) {
+    flex-direction: column;
+    align-items: center;
+  }
+  .content, .item:nth-child(even) .content {
+    text-align: center;
+  }
+  .item:nth-child(even) .numberWrapper {
+    margin-left: 0;
+  }
+}

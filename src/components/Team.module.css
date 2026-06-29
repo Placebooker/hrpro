@@ -1,0 +1,71 @@
+.team {
+  padding: 100px 0;
+  background-color: var(--color-white);
+  text-align: center;
+}
+
+.title {
+  text-transform: uppercase;
+  font-size: 2.5rem;
+  color: var(--color-primary);
+  margin-bottom: 80px;
+  display: inline-block;
+  background-color: var(--color-dark);
+  padding: 10px 40px;
+  border-radius: 5px;
+}
+
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+}
+
+.member {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 250px;
+}
+
+.imageWrapper {
+  width: 220px;
+  height: 220px;
+  background-color: var(--color-dark);
+  clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+  padding: 5px;
+  margin-bottom: 20px;
+  transition: transform 0.3s;
+}
+
+.member:hover .imageWrapper {
+  transform: scale(1.05);
+  background-color: var(--color-primary);
+}
+
+.imageInner {
+  width: 100%;
+  height: 100%;
+  clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+  position: relative;
+  background-color: #ddd;
+}
+
+.name {
+  font-size: 1.3rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  color: var(--color-dark);
+  margin-bottom: 10px;
+}
+
+.role {
+  font-size: 1rem;
+  color: #666;
+  text-transform: uppercase;
+  font-weight: 700;
+  white-space: pre-wrap;
+}
+
+/* Make center member bigger or slightly offset if needed, but flex wrap handles it mostly */

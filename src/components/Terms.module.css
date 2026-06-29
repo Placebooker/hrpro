@@ -1,0 +1,140 @@
+.container {
+  background-color: var(--color-light);
+  padding: 100px 0;
+}
+
+.section {
+  margin-bottom: 80px;
+}
+
+.title {
+  text-transform: uppercase;
+  font-size: 2.5rem;
+  color: var(--color-primary);
+  margin-bottom: 40px;
+  display: inline-block;
+  background-color: var(--color-dark);
+  padding: 10px 30px;
+  border-radius: 5px;
+}
+
+.termsList {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.termItem {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background-color: var(--color-white);
+  padding: 20px 30px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.checkIcon {
+  width: 50px;
+  height: 50px;
+  background-color: var(--color-primary);
+  clip-path: polygon(25% 5%, 75% 5%, 100% 50%, 75% 95%, 25% 95%, 0% 50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: var(--color-dark);
+  font-weight: 900;
+  font-size: 1.5rem;
+}
+
+.termText {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: var(--color-dark);
+}
+
+.guaranteeDesc {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  background-color: var(--color-dark);
+  color: var(--color-white);
+  padding: 30px;
+  border-radius: 10px;
+  margin-bottom: 40px;
+}
+
+.metricsGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+.metricsBox, .compensationBox {
+  background-color: var(--color-white);
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+  border-left: 5px solid var(--color-primary);
+}
+
+.boxTitle {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: var(--color-dark);
+}
+
+.metricsBox ul, .compensationBox ul, .stopConditions ul {
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.metricsBox li, .compensationBox li, .stopConditions li {
+  font-size: 1rem;
+  color: #444;
+}
+
+.refundText {
+  background-color: #ffeaea;
+  color: #d32f2f;
+  padding: 20px;
+  border-radius: 10px;
+  font-weight: 500;
+  margin-bottom: 40px;
+}
+
+.clientObligations {
+  background-color: var(--color-primary);
+  color: var(--color-dark);
+  padding: 30px;
+  border-radius: 10px;
+  font-weight: 500;
+  margin-bottom: 40px;
+  font-size: 1.05rem;
+  line-height: 1.5;
+}
+
+.stopConditions {
+  background-color: var(--color-dark);
+  color: var(--color-white);
+  padding: 30px;
+  border-radius: 10px;
+}
+
+.stopConditions .boxTitle {
+  color: var(--color-primary);
+}
+
+.stopConditions li {
+  color: #ddd;
+}
+
+@media (max-width: 768px) {
+  .metricsGrid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,119 @@
+.packages {
+  padding: 100px 0;
+  background-color: var(--color-white);
+}
+
+.title {
+  text-transform: uppercase;
+  font-size: 2.5rem;
+  color: var(--color-primary);
+  margin-bottom: 60px;
+  display: block;
+  text-align: center;
+  background-color: var(--color-dark);
+  padding: 10px 30px;
+  border-radius: 5px;
+  width: max-content;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background-color: var(--color-dark);
+  color: var(--color-white);
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.card:nth-child(even) {
+  background-color: var(--color-primary);
+  color: var(--color-dark);
+}
+
+.card:nth-child(even) .header {
+  background-color: var(--color-dark);
+  color: var(--color-primary);
+}
+
+.card:nth-child(even) .price {
+  background-color: var(--color-dark);
+  color: var(--color-white);
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.header {
+  background-color: var(--color-primary);
+  color: var(--color-dark);
+  padding: 20px;
+  text-align: center;
+  font-size: 1.5rem;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.content {
+  padding: 20px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.guarantee {
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+  border-bottom: 1px solid rgba(255,255,255,0.2);
+  padding-bottom: 10px;
+}
+
+.card:nth-child(even) .guarantee {
+  border-bottom: 1px solid rgba(0,0,0,0.1);
+}
+
+.description {
+  font-size: 0.95rem;
+  font-style: italic;
+}
+
+.vacancies {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  font-weight: 500;
+}
+
+.english {
+  font-size: 0.85rem;
+  background-color: rgba(255,255,255,0.1);
+  padding: 10px;
+  border-radius: 5px;
+  margin-top: auto;
+}
+
+.card:nth-child(even) .english {
+  background-color: rgba(0,0,0,0.05);
+}
+
+.price {
+  background-color: var(--color-primary);
+  color: var(--color-dark);
+  text-align: center;
+  padding: 15px;
+  font-size: 1.5rem;
+  font-weight: 900;
+  border-top: 2px solid rgba(0,0,0,0.1);
+}
